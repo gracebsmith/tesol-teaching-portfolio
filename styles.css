@@ -289,8 +289,14 @@ body.evaluations-page .nav-list a[aria-current="location"] {
   border-bottom-color: var(--blue);
 }
 
-.resume-pdf-link { margin: 1.2rem 0 0; }
-.resume-pdf-link a {
+.resume-pdf-links {
+  margin: 1.2rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem;
+}
+.resume-pdf-button {
+  min-height: 2.8rem;
   display: inline-flex;
   align-items: center;
   gap: .55rem;
@@ -301,7 +307,7 @@ body.evaluations-page .nav-list a[aria-current="location"] {
   font-weight: 750;
   text-decoration: none;
 }
-.resume-pdf-link a:hover { color: var(--blue-dark); background: var(--sage); }
+.resume-pdf-button:hover { color: var(--blue-dark); background: var(--sage); }
 
 .experience-photo {
   max-width: 25rem;
