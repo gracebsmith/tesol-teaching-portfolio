@@ -446,3 +446,43 @@ body.home-page .home-overview .section-heading .eyebrow { color: #f0dfc4; }
 body.home-page .home-overview h2 { color: var(--white); }
 body.home-page .home-overview .section-deck { color: #e4e9e9; }
 body.home-page .home-link-card { background: var(--paper); }
+
+
+/* Green document and section buttons on Teaching Philosophy, Experience, and Teaching Materials. */
+.philosophy-section .philosophy-nav-link {
+  border-color: var(--forest);
+  border-left-color: var(--forest-dark);
+  color: var(--white) !important;
+  background: var(--forest);
+}
+.philosophy-section .philosophy-nav-link:hover,
+.philosophy-section .philosophy-nav-link[aria-current="page"] {
+  border-color: var(--forest-dark);
+  color: var(--white) !important;
+  background: var(--forest-dark);
+}
+.resume-pdf-button {
+  border-left-color: var(--forest-dark);
+  color: var(--white);
+  background: var(--forest);
+}
+.resume-pdf-button:hover {
+  color: var(--white);
+  background: var(--forest-dark);
+}
+.materials-section .download-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  padding: .72rem 1rem;
+  border: 0;
+  border-left: 4px solid var(--forest-dark);
+  color: var(--white);
+  background: var(--forest);
+  font-weight: 750;
+  text-decoration: none;
+}
+.materials-section .download-link:hover {
+  color: var(--white);
+  background: var(--forest-dark);
+}
