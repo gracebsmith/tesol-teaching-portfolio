@@ -377,3 +377,78 @@ body.research-page .nav-list a[aria-current="page"] {
   .research-feature { grid-template-columns: 1fr; align-items: start; }
   .research-photo { width: min(100%, 25rem); }
 }
+
+
+/* Page background update: beige interior pages, green home page. */
+.section-blue,
+.section-green {
+  color: var(--ink);
+  background: var(--paper);
+}
+.section-blue .section-deck,
+.section-green .section-deck { color: var(--muted); }
+.section-blue .eyebrow { color: var(--blue); }
+.section-green .eyebrow { color: var(--forest); }
+
+.philosophy-sidebar { border-right-color: var(--line); }
+.philosophy-sidebar > .eyebrow,
+.philosophy-body > .eyebrow { color: var(--blue); }
+.philosophy-page-title { color: var(--blue-dark); }
+.philosophy-prose p,
+.philosophy-snapshot p { color: var(--ink); }
+.section-blue .philosophy-nav-link {
+  border-color: var(--line);
+  border-left-color: var(--blue);
+  color: var(--blue-dark) !important;
+  background: var(--white);
+}
+.section-blue .philosophy-nav-link:hover {
+  color: var(--blue-dark) !important;
+  background: var(--sand);
+}
+.section-blue .philosophy-nav-link[aria-current="page"] {
+  color: var(--blue-dark) !important;
+  background: var(--sand);
+  border-color: var(--blue);
+}
+.section-green .philosophy-sidebar > .eyebrow,
+.section-green .philosophy-body > .eyebrow { color: var(--forest); }
+.section-green .philosophy-page-title { color: var(--forest-dark); }
+.section-green .philosophy-nav-link {
+  border-color: var(--line);
+  border-left-color: var(--forest);
+  color: var(--forest-dark) !important;
+  background: var(--white);
+}
+.section-green .philosophy-nav-link:hover {
+  color: var(--forest-dark) !important;
+  background: var(--sand);
+}
+.section-green .philosophy-nav-link[aria-current="page"] {
+  color: var(--forest-dark) !important;
+  background: var(--sand);
+  border-color: var(--forest);
+}
+
+/* Keep the homepage green throughout, with light cards for readable content. */
+body.home-page .site-header {
+  background: var(--forest-dark);
+  border-bottom-color: #49685c;
+}
+body.home-page .brand { color: var(--white); }
+body.home-page .brand-subtitle { color: #e4e9e9; }
+body.home-page .nav-list a { color: var(--white); }
+body.home-page .nav-list a:hover,
+body.home-page .nav-list a[aria-current="page"],
+body.home-page .nav-list a[aria-current="location"] {
+  color: #f0dfc4;
+  border-bottom-color: #d8c3a5;
+}
+body.home-page .home-overview {
+  color: var(--white);
+  background: var(--forest-dark);
+}
+body.home-page .home-overview .section-heading .eyebrow { color: #f0dfc4; }
+body.home-page .home-overview h2 { color: var(--white); }
+body.home-page .home-overview .section-deck { color: #e4e9e9; }
+body.home-page .home-link-card { background: var(--paper); }
