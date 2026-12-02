@@ -557,3 +557,24 @@ body.home-page .home-link-card { background: var(--paper); }
 
 /* Add separation between the syllabus download and the calendar section. */
 .materials-section .calendar-heading { margin-top: 2rem; }
+
+
+/* Experience page: use the open space beside the heading and document buttons. */
+.experience-intro-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(16rem, .62fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+  margin-bottom: 3rem;
+}
+.experience-intro-layout .section-heading { max-width: none; margin-bottom: 0; }
+.experience-intro-layout .experience-photo {
+  width: 100%;
+  max-width: 24rem;
+  justify-self: end;
+  margin: 0;
+}
+@media (max-width: 760px) {
+  .experience-intro-layout { grid-template-columns: 1fr; }
+  .experience-intro-layout .experience-photo { justify-self: center; margin-top: 1.5rem; }
+}
