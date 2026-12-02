@@ -536,3 +536,20 @@ body.home-page .home-link-card { background: var(--paper); }
   .evaluation-stats,
   .evaluation-feedback { grid-template-columns: 1fr; }
 }
+
+
+/* About page kindergarten photo */
+.about-kindergarten-photo {
+  max-width: 44rem;
+  margin: 1.8rem 0 0;
+  padding: .6rem;
+  border: 1px solid var(--line);
+  background: var(--white);
+}
+.about-kindergarten-photo img { display: block; width: 100%; height: auto; }
+.about-kindergarten-photo figcaption {
+  padding: .65rem .35rem .1rem;
+  color: var(--muted);
+  font-size: .84rem;
+  line-height: 1.5;
+}
