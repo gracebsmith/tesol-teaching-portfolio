@@ -553,3 +553,7 @@ body.home-page .home-link-card { background: var(--paper); }
   font-size: .84rem;
   line-height: 1.5;
 }
+
+
+/* Add separation between the syllabus download and the calendar section. */
+.materials-section .calendar-heading { margin-top: 2rem; }
