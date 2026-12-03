@@ -597,3 +597,20 @@ body.home-page .home-link-card { background: var(--paper); }
   font-size: .9rem;
   line-height: 1.5;
 }
+
+
+/* Teaching Philosophy snapshot photo */
+.philosophy-snapshot-photo {
+  max-width: 52rem;
+  margin: 2rem auto;
+  padding: .6rem;
+  border: 1px solid var(--line);
+  background: var(--white);
+}
+.philosophy-snapshot-photo img { display: block; width: 100%; height: auto; }
+.philosophy-snapshot-photo figcaption {
+  padding: .65rem .35rem .1rem;
+  color: var(--muted);
+  font-size: .9rem;
+  line-height: 1.5;
+}
