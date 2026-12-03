@@ -578,3 +578,20 @@ body.home-page .home-link-card { background: var(--paper); }
   .experience-intro-layout { grid-template-columns: 1fr; }
   .experience-intro-layout .experience-photo { justify-self: center; margin-top: 1.5rem; }
 }
+
+
+/* Teaching Materials snapshot photo */
+.materials-class-photo {
+  max-width: 52rem;
+  margin: 2rem 0 0;
+  padding: .6rem;
+  border: 1px solid var(--line);
+  background: var(--white);
+}
+.materials-class-photo img { display: block; width: 100%; height: auto; }
+.materials-class-photo figcaption {
+  padding: .65rem .35rem .1rem;
+  color: var(--muted);
+  font-size: .9rem;
+  line-height: 1.5;
+}
