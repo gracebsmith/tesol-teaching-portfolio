@@ -580,16 +580,17 @@ body.home-page .home-link-card { background: var(--paper); }
 }
 
 
-/* Teaching Materials snapshot photo */
-.materials-class-photo {
+
+/* Evaluation page classroom photo */
+.evaluation-class-photo {
   max-width: 52rem;
   margin: 2rem 0 0;
   padding: .6rem;
   border: 1px solid var(--line);
   background: var(--white);
 }
-.materials-class-photo img { display: block; width: 100%; height: auto; }
-.materials-class-photo figcaption {
+.evaluation-class-photo img { display: block; width: 100%; height: auto; }
+.evaluation-class-photo figcaption {
   padding: .65rem .35rem .1rem;
   color: var(--muted);
   font-size: .9rem;
