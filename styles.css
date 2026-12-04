@@ -643,12 +643,12 @@ body.home-page .home-link-card { background: var(--paper); }
   font-size: clamp(1.7rem, 3vw, 2.2rem);
   font-weight: 500;
 }
-.teacher-evaluation {
+.mentor-evaluation {
   max-width: 68rem;
   padding: clamp(1.3rem, 3vw, 2rem);
   border-top: 4px solid var(--forest);
   background: var(--white);
 }
-.teacher-evaluation p { color: #35423d; }
-.teacher-evaluation ul { margin: .8rem 0 0; padding-left: 1.25rem; }
-.teacher-evaluation li + li { margin-top: .6rem; }
+.mentor-evaluation p { color: #35423d; }
+.mentor-evaluation ul { margin: .8rem 0 0; padding-left: 1.25rem; }
+.mentor-evaluation li + li { margin-top: .6rem; }
