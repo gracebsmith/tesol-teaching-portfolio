@@ -614,3 +614,21 @@ body.home-page .home-link-card { background: var(--paper); }
   font-size: .9rem;
   line-height: 1.5;
 }
+
+
+/* Teaching Videos page player */
+.teaching-video-artifact h2 {
+  margin-bottom: .7rem;
+  color: var(--forest-dark);
+  font-family: var(--serif);
+  font-size: 1.85rem;
+  font-weight: 500;
+}
+.teaching-video-player {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 1.4rem;
+  border: 1px solid var(--line);
+  background: #111;
+}
