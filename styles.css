@@ -680,3 +680,11 @@ body.home-page .home-link-card { background: var(--paper); }
   font-size: .95rem;
 }
 
+
+
+/* BYU–Hawaii medallion beside the About page photos */
+.about-medallion {
+  width: min(100%, 14rem);
+  margin: 0 auto;
+}
+.about-medallion img { display: block; width: 100%; height: auto; }
