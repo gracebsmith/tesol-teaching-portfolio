@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Student teaching practicum portfolio by Grace Smith.">
+  <meta name="theme-color" content="#2f5d50">
+  <title>Grace Smith | Student Teaching Practicum Portfolio</title>
+  <link rel="stylesheet" href="styles.css?v=20261228-practicum-portfolio">
+  <style>
+    .portfolio-viewer { width: min(100% - 2rem, 76rem); margin: 0 auto; padding: 2rem 0; }
+    .portfolio-viewer iframe { display: block; width: 100%; height: calc(100vh - 12rem); min-height: 36rem; border: 1px solid var(--line); background: var(--white); }
+    .portfolio-viewer h1 { color: var(--forest-dark); font-family: var(--serif); font-weight: 500; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Grace Smith, home">
+        <span class="brand-mark" aria-hidden="true">GS</span>
+        <span class="brand-name">Grace Smith<span class="brand-subtitle">TESOL teaching portfolio</span></span>
+      </a>
+      <nav aria-label="Page navigation"><ul class="nav-list"><li><a href="experience.html">← Experience</a></li></ul></nav>
+    </div>
+  </header>
+  <main id="main" class="portfolio-viewer">
+    <h1>Student Teaching Practicum Portfolio</h1>
+    <p id="portfolio-status" role="status">Loading the portfolio PDF…</p>
+    <iframe id="portfolio-frame" title="Student Teaching Practicum Portfolio PDF" hidden></iframe>
+  </main>
+  <script>
+    (async function () {
+      const status = document.getElementById("portfolio-status");
+      const frame = document.getElementById("portfolio-frame");
+      try {
+        const count = 13;
+        const chunks = await Promise.all(Array.from({ length: count }, async (_, i) => {
+          const file = "assets/documents/practicum-portfolio-" + String(i).padStart(2, "0") + ".bin";
+          const response = await fetch(file);
+          if (!response.ok) throw new Error("Unable to load portfolio data");
+          return new Uint8Array(await response.arrayBuffer());
+        }));
+        const size = chunks.reduce((sum, chunk) => sum + chunk.length, 0);
+        const pdf = new Uint8Array(size);
+        let offset = 0;
+        for (const chunk of chunks) {
+          pdf.set(chunk, offset);
+          offset += chunk.length;
+        }
+        frame.src = URL.createObjectURL(new Blob([pdf], { type: "application/pdf" }));
+        frame.hidden = false;
+        status.hidden = true;
+      } catch (_) {
+        status.textContent = "The portfolio PDF could not be loaded. Please refresh this page or return to Experience.";
+      }
+    }());
+  </script>
+</body>
+</html>
