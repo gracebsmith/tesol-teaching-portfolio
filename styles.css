@@ -688,3 +688,13 @@ body.home-page .home-link-card { background: var(--paper); }
   margin: 0 auto;
 }
 .about-medallion img { display: block; width: 100%; height: auto; }
+
+
+/* Stack each lesson plan's PDF and slide links on one left edge. */
+.lesson-plan-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .45rem;
+  margin-top: 1rem;
+}
